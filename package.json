@@ -31,7 +31,7 @@
     "@tanstack/react-router": "^1.130.1",
     "@uiw/codemirror-theme-vscode": "^4.24.2",
     "@uiw/react-codemirror": "^4.24.2",
-    "axios": "^1.11.0",
+    "axios": "^1.13.5",
     "class-variance-authority": "^0.7.1",
     "classnames": "^2.5.1",
     "clsx": "^2.1.1",
